@@ -47,6 +47,8 @@ from mledojo.utils import (
 from rich.console import Console
 from rich import print as rprint
 
+import utils.transport
+import utils.session
 # --- Centralized Logger Setup ---
 # Configure the main logger for the application
 log_formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
